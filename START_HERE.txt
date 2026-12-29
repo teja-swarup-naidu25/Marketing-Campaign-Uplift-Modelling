@@ -1,0 +1,11 @@
+PROJECT 3 — START HERE
+
+1. Read README.md and docs/METHODOLOGY.md.
+2. Create a Python environment and install requirements.txt.
+3. Keep the source experiment file at raw_data/hillstrom.csv.
+4. Run: python run_project.py
+5. Start the dashboard: python -m streamlit run dashboard/app.py
+
+The analysis compares Mens E-Mail vs No E-Mail and Womens E-Mail vs No E-Mail separately.
+Do not use segment, visit, conversion or spend as customer predictor columns.
+Read the limitations before interpreting any uplift or budget result.
