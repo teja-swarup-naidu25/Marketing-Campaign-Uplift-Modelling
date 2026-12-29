@@ -1,0 +1,23 @@
+.venv/
+venv/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.env
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+
+# The original Hillstrom customer file is kept local and not published.
+raw_data/*
+!raw_data/.gitkeep
+
+# Reproducible/generated data and model files stay local by default.
+processed/*
+!processed/.gitkeep
+models/*
+!models/.gitkeep
+outputs/*
+!outputs/.gitkeep
